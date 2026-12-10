@@ -1,0 +1,23 @@
+Build a complete, single-page modern web application called "TechnoBlade AI" powered by the Gemini 2.5 Flash model (`gemini-2.5-flash`). The UI must look ultra-sleek, futuristic, and "gajab" (glassmorphism, dark neon-accented theme, smooth animations, responsive design for mobile and desktop, clean typography, and intuitive workspace layout).
+
+Core Features Required:
+1. Brand & Interface ("TechnoBlade AI"):
+   - Prominent TechnoBlade AI branding, status indicator showing `gemini-2.5-flash` active, quick mode switcher tabs/pills, chat/session history sidebar (stored in localStorage), copy response button, markdown & LaTeX/math rendering support, and a clean input bar with file/image upload + camera capture.
+   - Include a setting/input for the Gemini API key (with clear guidance to keep keys safe and never expose secret keys publicly in client-side code if deploying publicly).
+
+2. Google Lens-Style Visual AI Mode:
+   - Allow users to upload an image or capture one via device camera.
+   - Show an instant image preview with scan/analyze animation.
+   - Send the image + user prompt to `gemini-2.5-flash` to identify objects, read text (OCR), translate visible text, explain diagrams/scenes, or answer visual questions with structured, easy-to-scan results.
+
+3. Math Solver Mode:
+   - Dedicated Math Solver capabilities using `gemini-2.5-flash`: solve algebra, calculus, trigonometry, word problems, or math photos uploaded via image input.
+   - Always show step-by-step solutions clearly, highlight the final answer, and format mathematical expressions cleanly.
+
+4. Homework Helper & All-in-One Study/Utility Assistant:
+   - Homework helper across subjects (Science, Coding, History, Languages, etc.): explain concepts simply, summarize notes, generate practice questions, or check answers without just dumping confusing walls of text.
+   - All-in-one smart prompts/tools (e.g., Quick Explain, Step-by-Step Solve, Summarize, Code/Logic Helper) accessible right from the interface.
+
+Technical & Quality Requirements:
+- Use clean, well-structured, runnable code (HTML/CSS/JS or React + Tailwind) with zero placeholder dead buttons—every button, mode switch, image uploader, and send action must work smoothly.
+- Handle loading states, empty states, and API errors gracefully with helpful user-friendly messages.
